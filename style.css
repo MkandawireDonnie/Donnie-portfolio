@@ -1,7 +1,10 @@
-
 header {
     background-color: #222222;
     color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc9c9;
+    border-radius: 10px;
 }
 
 nav {
@@ -17,28 +20,14 @@ nav {
 
 section {
     background-color: #dddcdc;
-}
-
-header {
-    padding: 30px;
-    margin-bottom: 20px;
-    border: 1px solid #ccc9c9;
-    border-radius: 10px;
-}
-
-
-section {
     border: 1px solid #ccc9c9;
     border-radius: 10px;
     padding: 20px;
     margin: 15px;
+    width: 90%;
 }
 
 main {
     max-width: 1000px;
     margin: auto;
-}
-
-section {
-    width: 90%;
 }
